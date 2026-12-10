@@ -1,0 +1,17 @@
+export const tracks = [
+  { id: 't1', title: 'Midnight City', artist: 'M83', album: 'Hurry Up, We’re Dreaming', duration: '4:03', cover: 'https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500&auto=format&fit=crop&q=85', audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3', mood: 'Electronic' },
+  { id: 't2', title: 'Sunset Lover', artist: 'Petit Biscuit', album: 'Presence', duration: '3:57', cover: 'https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500&auto=format&fit=crop&q=85', audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3', mood: 'Chill' },
+  { id: 't3', title: 'The Less I Know The Better', artist: 'Tame Impala', album: 'Currents', duration: '3:36', cover: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500&auto=format&fit=crop&q=85', audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3', mood: 'Indie' },
+  { id: 't4', title: 'A Moment Apart', artist: 'ODESZA', album: 'A Moment Apart', duration: '3:54', cover: 'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500&auto=format&fit=crop&q=85', audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3', mood: 'Electronic' },
+  { id: 't5', title: 'Feels Like We Only Go Backwards', artist: 'Tame Impala', album: 'Lonerism', duration: '3:12', cover: 'https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=500&auto=format&fit=crop&q=85', audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3', mood: 'Indie' },
+  { id: 't6', title: 'Weightless', artist: '中村', album: 'Blue Hour', duration: '4:18', cover: 'https://images.unsplash.com/photo-1500534623283-312aade485b7?w=500&auto=format&fit=crop&q=85', audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3', mood: 'Focus' },
+  { id: 't7', title: 'Intro', artist: 'The xx', album: 'xx', duration: '2:07', cover: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?w=500&auto=format&fit=crop&q=85', audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3', mood: 'Ambient' },
+  { id: 't8', title: 'Nightcall', artist: 'Kavinsky', album: 'OutRun', duration: '4:18', cover: 'https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500&auto=format&fit=crop&q=85', audio: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3', mood: 'Synthwave' }
+];
+
+export const playlists = [
+  { id: 'p1', title: 'Late Night Drive', description: 'Neon lights, open roads, no destination.', cover: 'https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600&auto=format&fit=crop&q=85', trackIds: ['t1','t8','t7'] },
+  { id: 'p2', title: 'Soft Focus', description: 'A little space to think clearly.', cover: 'https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600&auto=format&fit=crop&q=85', trackIds: ['t2','t6','t4'] },
+  { id: 'p3', title: 'Indie Discoveries', description: 'Guitars, colour, and unexpected turns.', cover: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600&auto=format&fit=crop&q=85', trackIds: ['t3','t5','t7'] },
+  { id: 'p4', title: 'Electronic Horizons', description: 'Wide open soundscapes and big feelings.', cover: 'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&auto=format&fit=crop&q=85', trackIds: ['t4','t1','t8'] }
+];
