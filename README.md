@@ -90,7 +90,7 @@ No automated unit or browser tests are currently included. GitHub Actions runs l
 
 The repository includes a GitHub Pages deployment workflow. In GitHub, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. Push to `main` or run the deployment workflow manually.
 
-**Live URL:** Not verified. Add the actual Pages URL after a successful deployment.
+**Live URL:** https://rudraism19.github.io/SapphireIQ-Spotify-Replica/ (GitHub Actions deployment succeeded on 18 December 2026; verify in a browser before submission).
 
 ## Screenshots
 
