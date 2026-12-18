@@ -10,12 +10,10 @@ A responsive Spotify-inspired music player built with React, Vite, CSS and the b
 
 ## Tech stack
 
-- React 18
-- Vite 6
-- JavaScript (ES modules)
-- CSS
+- React 18, Vite 6, JavaScript (ES modules) and CSS
 - Lucide React icons
 - HTML5 Audio API
+- GitHub Actions / GitHub Pages deployment workflow
 
 ## Features implemented
 
@@ -31,19 +29,18 @@ A responsive Spotify-inspired music player built with React, Vite, CSS and the b
 
 ```text
 .
+├── .github/workflows/
+│   ├── ci.yml
+│   └── deploy.yml
 ├── .gitignore
 ├── index.html
 ├── package.json
+├── vite.config.js
 ├── README.md
 └── src/
     ├── components/
-    │   ├── PlayerBar.jsx
-    │   ├── Sidebar.jsx
-    │   └── Topbar.jsx
     ├── context/
-    │   └── PlayerContext.jsx
     ├── data/
-    │   └── tracks.js
     ├── App.jsx
     ├── main.jsx
     └── styles.css
@@ -87,11 +84,13 @@ Not applicable. The application uses local demonstration data and browser audio 
 
 ## Tests and quality checks
 
-No automated unit or browser tests are currently included. Run lint and production build commands before submission. Manually verify playback, track changes, search empty states, playlist navigation, keyboard interaction and the responsive layout at 375px, 768px and desktop widths.
+No automated unit or browser tests are currently included. GitHub Actions runs lint and production build checks. Manually verify playback, track changes, search empty states, playlist navigation, keyboard interaction and responsive layout at 375px, 768px and desktop widths.
 
 ## Deployment
 
-**Live URL:** Not currently verified. Deploy the Vite application to Vercel, Netlify or GitHub Pages and add the tested URL here before submission.
+The repository includes a GitHub Pages deployment workflow. In GitHub, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. Push to `main` or run the deployment workflow manually.
+
+**Live URL:** Not verified. Add the actual Pages URL after a successful deployment.
 
 ## Screenshots
 
