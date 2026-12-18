@@ -7,9 +7,9 @@ import Topbar from './components/Topbar.jsx';
 import PlayerBar from './components/PlayerBar.jsx';
 
 function TrackRow({ track, index, list }) {
-  const { currentTrack, isPlaying, playTrack } = usePlayer();
+  const { currentTrack, isPlaying, playTrack, togglePlay } = usePlayer();
   const selected = currentTrack?.id === track.id;
-  return <button className={`track-row ${selected ? 'selected' : ''}`} onClick={() => selected ? null : playTrack(track, list)} onDoubleClick={() => playTrack(track, list)}>
+  return <button className={`track-row ${selected ? 'selected' : ''}`} onClick={() => selected ? togglePlay() : playTrack(track, list)}>
     <span className="track-index">{selected && isPlaying ? <span className="playing-bars"><i/><i/><i/></span> : String(index + 1).padStart(2,'0')}</span>
     <img className="track-thumb" src={track.cover} alt="" />
     <span className="track-main"><b>{track.title}</b><small>{track.artist}</small></span>
